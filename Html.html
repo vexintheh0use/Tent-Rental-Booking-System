@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampBook | Tent & Ground Rental</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="logo-box">
+            <img src="https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=200&q=80" alt="Campfire flames" width="75" height="45">
+            <h1>CampBook Outdoors</h1>
+        </div>
+        <nav>
+            <a href="#catalog">Catalog</a>
+            <a href="#book">Book Tent</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <aside class="filters">
+            <h2>Filters</h2>
+            <form>
+                <fieldset>
+                    <legend>Landscape</legend>
+                    <label><input type="checkbox" checked> Riverside</label>
+                    <label><input type="checkbox" checked> Forest</label>
+                    <label><input type="checkbox" checked> Mountain Peak</label>
+                    <label><input type="checkbox"> Desert Dunes</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Amenities</legend>
+                    <label><input type="checkbox" checked> Campfire</label>
+                    <label><input type="checkbox"> BBQ</label>
+                    <label><input type="checkbox" checked> Washroom</label>
+                    <label><input type="checkbox"> Electric Charging</label>
+                </fieldset>
+                <input type="reset" value="Reset">
+            </form>
+        </aside>
+
+        <div class="content">
+
+            <div class="promo-banner">
+                <p><strong>Winter Season Open:</strong> Flat 15% off on all Mountain Peak and Riverside tent pitches!</p>
+            </div>
+
+            <section id="catalog">
+                <h2>Campground Catalog</h2>
+                <div class="grid">
+
+                    <article class="card">
+                        <span class="badge">Riverside</span>
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=500&q=80" alt="Riverside tent">
+                        <h3>Riverbend Camp</h3>
+                        <p><strong>Rate:</strong> <del>₹1500</del> <ins>₹1200</ins> | <strong>Pitch:</strong> 4m &times; 4m (16m<sup>2</sup>)</p>
+                        <p><strong>Amenities:</strong> <mark>Campfire</mark>, Washroom, BBQ</p>
+                        <hr>
+                        <p><strong>Host Rules:</strong></p>
+                        <ul>
+                            <li><b>Pets allowed</b> on leash</li>
+                            <li><i>Stargazing spot</i> near river bank</li>
+                            <li><u>Quiet hours:</u> 10 PM to 6 AM</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <span class="badge">Mountain Peak</span>
+                        <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=500&q=80" alt="Mountain tent">
+                        <h3>Alpine Peak Base</h3>
+                        <p><strong>Rate:</strong> <del>₹2000</del> <ins>₹1650</ins> | <strong>Pitch:</strong> 6m &times; 4m (24m<sup>2</sup>)</p>
+                        <p><strong>Amenities:</strong> <mark>Campfire</mark>, Electric Charging, Washroom</p>
+                        <hr>
+                        <p><strong>Host Rules:</strong></p>
+                        <ul>
+                            <li><b>Pets allowed</b> inside tents</li>
+                            <li><i>Stargazing spot</i> at ridge point</li>
+                            <li><u>Quiet hours:</u> 9 PM to 5 AM</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <span class="badge">Forest</span>
+                        <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=500&q=80" alt="Forest tent">
+                        <h3>Pine Forest Site</h3>
+                        <p><strong>Rate:</strong> <ins>₹1100</ins> | <strong>Pitch:</strong> 5m &times; 5m (25m<sup>2</sup>)</p>
+                        <p><strong>Amenities:</strong> BBQ, Washroom, <mark>Electric Charging</mark></p>
+                        <hr>
+                        <p><strong>Host Rules:</strong></p>
+                        <ul>
+                            <li><b>Pets allowed</b> in fenced zone</li>
+                            <li><i>Stargazing spot</i> in open clearing</li>
+                            <li><u>Quiet hours:</u> 10 PM to 6 AM</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <span class="badge">Desert Dunes</span>
+                        <img src="https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=500&q=80" alt="Desert tent">
+                        <h3>Golden Dune Camp</h3>
+                        <p><strong>Rate:</strong> <ins>₹1400</ins> | <strong>Pitch:</strong> 6m &times; 6m (36m<sup>2</sup>)</p>
+                        <p><strong>Amenities:</strong> <mark>Campfire</mark>, BBQ, Washroom</p>
+                        <hr>
+                        <p><strong>Host Rules:</strong></p>
+                        <ul>
+                            <li><b>Pets allowed</b> everywhere</li>
+                            <li><i>Stargazing spot</i> on top dune</li>
+                            <li><u>Quiet hours:</u> 11 PM to 6 AM</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </section>
+
+            <section id="book" class="form-box">
+                <h2>Campground Booking Form</h2>
+                <form>
+                    <fieldset>
+                        <legend>Booking Details</legend>
+                        <label for="email">Camper Email:</label>
+                        <input type="email" id="email" placeholder="you@example.com" required>
+
+                        <label for="site">Select Site:</label>
+                        <select id="site">
+                            <option>Riverbend Camp (Riverside)</option>
+                            <option>Alpine Peak Base (Mountain Peak)</option>
+                            <option>Pine Forest Site (Forest)</option>
+                            <option>Golden Dune Camp (Desert Dunes)</option>
+                        </select>
+
+                        <label for="checkin">Check-in Date:</label>
+                        <input type="date" id="checkin" required>
+
+                        <label for="campers">Camper Headcount:</label>
+                        <input type="number" id="campers" min="1" max="10" value="2" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Tent &amp; Gear Rental Add-ons</legend>
+                        <label><input type="checkbox" checked> 2-Person Dome Tent (+₹400)</label>
+                        <label><input type="checkbox" checked> Sleeping Bags (+₹150)</label>
+                        <label><input type="checkbox"> Camping Lantern (+₹100)</label>
+                        <label><input type="checkbox"> Portable Stove (+₹200)</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Bonfire Wood Bundle Selector</legend>
+                        <label><input type="radio" name="wood" value="none"> None (₹0)</label>
+                        <label><input type="radio" name="wood" value="small" checked> Standard 5kg Bundle (₹250)</label>
+                        <label><input type="radio" name="wood" value="large"> Large 12kg Bundle (₹500)</label>
+                    </fieldset>
+
+                    <button type="submit">Book Now</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <a href="#book" class="fixed-help">Quick Book</a>
+
+    <footer>
+        <p><small>&copy; 2026 CampBook Rental System | CSE326 Project</small></p>
+    </footer>
+
+</body>
+</html>
